@@ -24,3 +24,7 @@ Hydrated
 
 - The server HTML has none of the list's links, and a tap does nothing until the page has hydrated. A tap before hydration is lost: the list is still closed once the scripts have run.
 - Once open, the trigger has `data-panel-open`, the attribute Base UI sets on `Collapsible.Trigger`, while the chevron's class is `group-data-open:rotate-180`, so it does not turn.
+
+## Screenshot
+
+`screenshots/open-before-after.png`: the list open with 16.20.4, and with `InlineTOC` rendered as a native `<details>` (Pixel 7, light theme).
